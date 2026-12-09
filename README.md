@@ -1,5 +1,5 @@
 [LAYRS_README.md](https://github.com/user-attachments/files/36077899/LAYRS_README.md)
-# LAYR-A-Library-Companion<div align="center">
+# LAYR-a-Steam-Client<div align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:09090b,45:17171d,100:5b4a91&text=LAYRS&fontSize=82&fontColor=F5F3FF&fontAlignY=42&desc=YOUR%20LIBRARY.%20YOUR%20LAYERS.&descSize=15&descAlignY=64&animation=fadeIn"
     width="100%"
