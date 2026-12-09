@@ -37,14 +37,6 @@ This page explains the terms and legal notices intended to apply to the LAYRS so
 
 </div>
 
-> **Publication notice — complete before release:** This document is a project-specific legal draft, not a substitute for advice from a qualified lawyer. Replace every `[BRACKETED FIELD]`, verify every product and data-handling statement against the released build, and obtain legal review for the jurisdictions in which LAYRS will be distributed. Do not present this template as a finalized policy while placeholders remain.
-
-**Effective date:** `[EFFECTIVE DATE]`  
-**Last updated:** `[LAST UPDATED DATE]`  
-**Project operator / publisher:** `[LEGAL NAME OR RESPONSIBLE PUBLISHER]`  
-**Contact:** `[LEGAL CONTACT EMAIL OR CONTACT URL]`  
-**Governing jurisdiction:** `[COUNTRY AND STATE / REGION]`
-
 ---
 
 ## 01 — About these terms
